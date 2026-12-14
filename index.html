@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARGENTAVIA | Descubrí Argentina</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#183047;background:#f5f8fc}
+header{background:#123d63;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h1{letter-spacing:2px;margin:0}
+header span{color:#f0c66b}
+nav a{color:white;text-decoration:none;margin:8px}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#155d91,#39a4c8);color:white}
+.hero h2{font-size:40px;margin:0 0 15px}
+.hero p{font-size:18px}
+.search{background:white;max-width:550px;margin:25px auto;padding:10px;border-radius:9px;display:flex;gap:8px}
+.search input{flex:1;min-width:0;padding:12px;border:0;font-size:16px}
+button{background:#e4b84e;border:0;padding:13px 20px;border-radius:7px;font-weight:bold}
+section{padding:45px 7%;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:25px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 3px 15px #0001}
+.card h3{color:#17618c}
+footer{background:#123d63;color:white;text-align:center;padding:25px}
+@media(max-width:600px){.hero h2{font-size:30px}.search{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+<h1>ARGENTA<span>VIA</span></h1>
+<nav>
+<a href="#destinos">Destinos</a>
+<a href="#servicios">Servicios</a>
+<a href="#comercios">Comercios</a>
+</nav>
+</header>
+<main>
+<div class="hero">
+<h2>Descubrí Argentina</h2>
+<p>Tu próximo viaje comienza acá.</p>
+<p>Explorá destinos, alojamientos, gastronomía y experiencias.</p>
+<div class="search">
+<input id="busqueda" placeholder="¿Qué lugar querés descubrir?">
+<button onclick="buscar()">Buscar</button>
+</div>
+</div>
+<section id="destinos">
+<h2>Descubrí nuestros destinos</h2>
+<div class="cards">
+<div class="card"><h3>🏔️ Patagonia</h3><p>Montañas, lagos y glaciares.</p></div>
+<div class="card"><h3>🌄 Norte argentino</h3><p>Cultura y paisajes inolvidables.</p></div>
+<div class="card"><h3>🌿 Litoral</h3><p>Naturaleza y cataratas.</p></div>
+<div class="card"><h3>🏙️ Buenos Aires</h3><p>Historia, cultura y entretenimiento.</p></div>
+</div>
+</section>
+<section id="servicios">
+<h2>Encontrá todo para tu viaje</h2>
+<div class="cards">
+<div class="card"><h3>🏨 Alojamientos</h3><p>Encontrá dónde hospedarte.</p></div>
+<div class="card"><h3>🍽️ Gastronomía</h3><p>Descubrí sabores argentinos.</p></div>
+<div class="card"><h3>🧭 Excursiones</h3><p>Viví nuevas experiencias.</p></div>
+</div>
+</section>
+<section id="comercios">
+<h2>¿Tenés un negocio turístico?</h2>
+<p>Sumá tu negocio a ARGENTAVIA.</p>
+<button onclick="alert('Próximamente podrás registrar tu negocio.')">Publicar mi negocio</button>
+</section>
+</main>
+<footer>© 2026 ARGENTAVIA · Descubrí Argentina</footer>
+<script>
+function buscar(){
+let texto=document.getElementById('busqueda').value.trim();
+if(!texto){alert('Escribí un destino o servicio.');return;}
+alert('Próximamente encontrarás resultados para: '+texto);
+}
+</script>
+</body>
+</html>
